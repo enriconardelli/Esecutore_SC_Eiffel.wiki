@@ -19,7 +19,7 @@ Nella specifica SCXML deve avere attributi *'xmlns'* e *'version'* ma qui non vi
 
 ## &lt;datamodel&gt;
 È un elemento wrapper che contiene 0 o più elementi *&lt;data&gt;*. (warning se ne contiene 0) 
-Attualmente non viene verificato che i sui figli siamo *&lt;data&gt;* ma è sufficiente che abbiamo gli attributi corretti.
+Attualmente non viene verificato che i sui figli siano *&lt;data&gt;* ma è sufficiente che abbiano gli attributi corretti.
 
 ## &lt;data&gt;
 Serve per dichiarare le variabili del Datamodel. Deve avere come attributi *'id'* e *'expr'*.
