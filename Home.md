@@ -31,7 +31,7 @@ Rappresenta uno stato finale. Deve avere attributo *'id'*. Non ci sono controlli
 
 ## &lt;state&gt;
 Rappresenta uno stato XOR. Se non ha figli *&lt;state&gt;* o *&lt;parallel&gt;* si chiama stato atomico, altrimenti si chiama stato gerarchico.
-Deve avere attributo *'id'*. Non può avere come valore di  *'id'* la stringa vuota o blank e non può essere un duplicato.
+Deve avere attributo *'id'*. Non può avere come valore di  *'id'* la stringa vuota o blank o 'NULL'e non può essere un duplicato.
 Può avere *'initial'* come attributo se e solo se non è uno stato atomico. L'eventuale valore di *'initial'* deve essere l' *'id'* di un figlio dello stato. 
 
 #### Può avere come figli:
