@@ -63,7 +63,7 @@ Se c'è un solo *'id'* come valore di *'target'*, *'transition'* può avere attr
 
 La transizione singola è illegale se il minimo antenato comune (MAC)  di sorgente e destinazione è &lt;parallel&gt; e sorgente e destinazione sono uno antenato dell'altro e sono tutti &lt;parallel&gt; dal più alto al genitore del più basso, oppure se MAC è &lt;parallel&gt; ed è diverso da sorgente e destinazione (attraversamento frontiera).
 
-La transizione singola può avere l'attributo *'type'* con valore internal per specificare se la transizione è interna quando è possibile.
+La transizione singola può avere l'attributo *'type'* con valore 'internal' per specificare se la transizione è interna quando è possibile.
 *transition* può avere attributo *'event'* con valore qualsiasi.
 *transition* può avere attributo *'cond'. L'eventuale valore di *'cond'* non può essere stringa vuota o blank o NULL. La condizione deve essere una striga che identifica un booleano nel datamodel oppure deve avere una striga che identifica un intero nel datamodel seguita da '<' o '>' o '/' o '='.
 
