@@ -81,11 +81,15 @@ L'espressione deve essere una tra le seguenti:'>', '<', '<=', '>=', '=', '/='. A
 - &lt;assign&gt;
 - &lt;log&gt;
 
+ *&lt;assign&gt;* e  *&lt;log&gt;* possono occorrere 0 o più volte. Altri elementi vengono ignorati con un warning
+
 ## &lt;onexit&gt;
 
 #### Può avere come figli:
 - &lt;assign&gt;
 - &lt;log&gt;
+
+ *&lt;assign&gt;* e  *&lt;log&gt;* possono occorrere 0 o più volte. Altri elementi vengono ignorati con un warning
 
 ## &lt;assign&gt;
 *'assign'* deve avere attributo *'location'* e *'expr'*. Il valore di *'location'* deve essere l'*'id'* di un *'data'* nel  *'datamodel'*.   Il valore di *'expr'* deve essere un valore tra questi: 'true' , 'false' , 'inc' , 'dec' o un intero.
