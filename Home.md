@@ -14,6 +14,7 @@ Nella specifica SCXML deve avere attributi *'xmlns'* e *'version'* ma qui non vi
 - &lt;parallel&gt;
 - &lt;final&gt;
 - &lt;datamodel&gt;
+
 È obbligatorio che ci sia almeno un figlio *&lt;state&gt;* o  *&lt;parallel&gt;*.
 
 ## &lt;datamodel&gt;
