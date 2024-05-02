@@ -66,7 +66,7 @@ La transizione singola è illegale se il minimo antenato comune (MAC)  di sorgen
 La transizione singola può avere l'attributo *'type'* con valore 'internal' per specificare se la transizione è interna quando è possibile.
 *transition* può avere attributo *'event'* con valore qualsiasi.
 *transition* può avere attributo *'cond'*. L'eventuale valore di *'cond'* non può essere stringa vuota o blank o NULL. La condizione deve essere una striga che identifica un booleano nel datamodel oppure deve avere una striga che identifica un intero seguito da una espressione seguita da un intero.
-L'espressione deve essere una tra le seguenti: intero seguito da '>', '<', '<=', '>=', '=', '/='. Attualmente non sono controllate tutte.
+L'espressione deve essere una tra le seguenti:'>', '<', '<=', '>=', '=', '/='. Attualmente non sono controllate tutte.
 
 
 #### Può avere come figli:
