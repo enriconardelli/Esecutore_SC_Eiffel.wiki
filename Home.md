@@ -19,7 +19,7 @@ Nella specifica SCXML deve avere attributi *'xmlns'* e *'version'* ma qui non vi
 
 ## &lt;datamodel&gt;
 È un elemento wrapper che contiene 0 o più elementi *&lt;data&gt;*. (warning se ne contiene 0) 
-Attualmente non viene verificato che i sui figli siamo *&lt;data&gt;*ma è sufficiente che abbiamo gli attributi corretti.
+Attualmente non viene verificato che i sui figli siamo *&lt;data&gt;* ma è sufficiente che abbiamo gli attributi corretti.
 
 ## &lt;data&gt;
 Serve per dichiarare le variabili del Datamodel. Deve avere come attributi *'id'* e *'expr'*.
@@ -30,7 +30,7 @@ Non può avere come *'id'* la stringa vuota o blank o 'NULL'.
 Rappresenta uno stato finale. Deve avere attributo *'id'*. Non ci sono controlli a riguardo
 
 ## &lt;state&gt;
-Rappresenta uno stato XOR. Se non ha figlii *&lt;state&gt;* o *&lt;parallel&gt;* si chiama stato atomico, altrimenti si chiama stato gerarchico.
+Rappresenta uno stato XOR. Se non ha figli *&lt;state&gt;* o *&lt;parallel&gt;* si chiama stato atomico, altrimenti si chiama stato gerarchico.
 Deve avere attributo *'id'*. Non può avere come valore di  *'id'* la stringa vuota o blank o 'NULL' e non può essere un duplicato.
 Può avere *'initial'* come attributo se e solo se non è uno stato atomico. L'eventuale valore di *'initial'* deve essere l' *'id'* di un figlio dello stato. 
 
