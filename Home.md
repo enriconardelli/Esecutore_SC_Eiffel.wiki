@@ -59,7 +59,7 @@ Deve avere come figlio *&lt;state&gt;* o *&lt;parallel&gt;*
 
 Deve avere attributo *'target'* . Il valore di *'target'* deve essere l' *'id'* di uno stato o gli *'id'* di più stati separati da almeno uno spazio.
 Se ho più stati target ho una transizione fork.
-Se c'è un solo *'id'* come valore di *'target'*, *'transition'* può avere attributo *'source'* per indicare una transizione merge che ha come stati di partenza lo stato in cui questa transizione è presente e l' *'id'* o gli *'id'* specificati in *'source'*. Se *'source'* è vuoto c'è un warning.  Non è possibile avere una transizione fork e merge contemporaneamente. Errore se le sorgenti o le destinazioni non sono compatibile per le transizioni merge e fork.
+Se c'è un solo *'id'* come valore di *'target'*, *'transition'* può avere attributo *'source'* per indicare una transizione merge che ha come stati di partenza lo stato in cui questa transizione è presente e l' *'id'* o gli *'id'* specificati in *'source'*. Se *'source'* è vuoto c'è un warning.  Non è possibile avere una transizione fork e merge contemporaneamente. Viene segnalato un errore se le sorgenti o le destinazioni non sono compatibili per le transizioni merge e fork.
 
 La transizione singola è illegale se il minimo antenato comune (MAC) è &lt;parallel&gt; e inoltre: sorgente e destinazione sono uno antenato dell'altro e sono tutti &lt;parallel&gt; dal più alto al genitore del più basso, oppure se MAC è diverso da entrambi (attraversamento frontiera).
 La transizione singola può avere l'attributo *'type'* con valore internal per specificare se la transizione è interna quando è possibile.
