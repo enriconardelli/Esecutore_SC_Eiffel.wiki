@@ -73,7 +73,7 @@ L'espressione deve essere una tra le seguenti:'>', '<', '<=', '>=', '=', '/='. A
 - &lt;assign&gt;
 - &lt;log&gt;
 
- *&lt;assign&gt;* e  *&lt;log&gt; * possono occorrere 0 o più volte. Altri elementi vengono ignorati con un warning
+ *&lt;assign&gt;* e  *&lt;log&gt;* possono occorrere 0 o più volte. Altri elementi vengono ignorati con un warning
 
 ## &lt;onentry&gt;
 
