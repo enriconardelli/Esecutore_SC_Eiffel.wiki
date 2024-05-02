@@ -62,6 +62,7 @@ Se ho più stati target ho una transizione fork.
 Se c'è un solo *'id'* come valore di *'target'*, *'transition'* può avere attributo *'source'* per indicare una transizione merge che ha come stati di partenza lo stato in cui questa transizione è presente e l' *'id'* o gli *'id'* specificati in *'source'*. Se *'source'* è vuoto c'è un warning.  Non è possibile avere una transizione fork e merge contemporaneamente. Viene segnalato un errore se le sorgenti o le destinazioni non sono compatibili per le transizioni merge e fork.
 
 La transizione singola è illegale se il minimo antenato comune (MAC)  di sorgente e destinazione è &lt;parallel&gt; e sorgente e destinazione sono uno antenato dell'altro e sono tutti &lt;parallel&gt; dal più alto al genitore del più basso, oppure se MAC è &lt;parallel&gt; ed è diverso da sorgente e destinazione (attraversamento frontiera).
+
 La transizione singola può avere l'attributo *'type'* con valore internal per specificare se la transizione è interna quando è possibile.
 *transition* può avere attributo *'event'* con valore qualsiasi.
 *transition* può avere attributo *'cond'. L'eventuale valore di *'cond'* non può essere stringa vuota o blank o NULL. La condizione deve essere una striga che identifica un booleano nel datamodel oppure deve avere una striga che identifica un intero nel datamodel seguita da '<' o '>' o '/' o '='.
