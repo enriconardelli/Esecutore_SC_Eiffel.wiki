@@ -5,9 +5,11 @@ Lo scopo di questo file è descrivere le caratteristiche di tutti i file XML che
 
 ## &lt;scxml&gt;
 
-Questo è l'elemento di massimo livello del file. Attualmente non viene controllato che sia abbia etichetta *'scxml'*. 
+Questo è l'elemento di massimo livello del file. 
 
-Nella specifica SCXML deve avere attributi *'xmlns'* e *'version'* ma qui non viene controllato. È possibile inserire attributo *'initial'* per specificare lo stato iniziale. Se c'è *'initial'* il suo valore deve essere un *'id'* valido cioè deve essere *'id'* di uno stato. (warning se non è presente *'initial'*) 
+Deve avere attributo *'xmlns'* con valore 'http://www.w3.org/2005/07/scxml'. 
+Deve avere attributo *'version'* con valore '1.0'.
+ È possibile inserire attributo *'initial'* per specificare lo stato iniziale. Se c'è *'initial'* il suo valore deve essere un *'id'* valido cioè deve essere *'id'* di uno stato. (warning se non è presente *'initial'*) 
 
 #### Può avere come figli:
 - &lt;state&gt;
