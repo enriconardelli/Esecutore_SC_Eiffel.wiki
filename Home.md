@@ -101,4 +101,4 @@ L'espressione deve essere una tra le seguenti:'>', '<', '<=', '>=', '=', '/='. A
 
 ## &lt;history&gt;
 Questo elemento può essere figlio solo di *'state'* (warning se figlio di *'paralle'*).
-Può avere attributi *'id'* e *'type'*.  Il valore di *'id'* può essere qualsiasi. Il valore di *'type'* può essere 'deep', negli altri casi viene considerato 'shallow'.
+Può avere attributo *'type'*. Il valore di *'type'* può essere 'deep', negli altri casi viene considerato 'shallow'.
