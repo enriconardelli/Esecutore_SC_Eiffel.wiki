@@ -44,6 +44,8 @@ Può avere *'initial'* come attributo se e solo se non è uno stato atomico. L'e
 - &lt;state&gt;
 - &lt;parallel&gt;
 
+*&lt;history&gt;* dovrebbe essere unico.
+
 ## &lt;parallel&gt;
 Rappresenta uno stato AND.
 Deve avere attributo *'id'*. Non può avere come valore di *'id'* la stringa vuota o blank o 'NULL' e non può essere un duplicato.
@@ -56,6 +58,8 @@ Deve avere come figlio *&lt;state&gt;* o *&lt;parallel&gt;*
 - &lt;history&gt;
 - &lt;state&gt;
 - &lt;parallel&gt;
+
+*&lt;history&gt;* dovrebbe essere unico.
 	
 ## &lt;transition&gt;
 
@@ -100,5 +104,5 @@ L'espressione deve essere una tra le seguenti:'>', '<', '<=', '>=', '=', '/='. A
 *'log'* deve avere attributo *'name'*. Il valore di *'name'* può essere qualsiasi. 
 
 ## &lt;history&gt;
-Questo elemento può essere figlio solo di *'state'* (warning se figlio di *'paralle'*).
+Attualmente questo elemento può essere figlio solo di *'state'*  (warning se figlio di *'paralle'*).
 Può avere attributo *'type'*. Il valore di *'type'* può essere 'deep', negli altri casi viene considerato 'shallow'.
