@@ -1,6 +1,7 @@
 # Introduzione
 
 Lo scopo di questo file è descrivere le caratteristiche di tutti i file XML che sono riconosciuti ed eseguiti dal progetto SC_XML_fs_1 scritto in EIFFEL. I file eseguibili si basano sulla specifica SCXML con alcune variazioni per renderlo più semplice. Ora elencherò tutti i controlli riguardo la sintassi che esegue il progetto (principalmente nella classe CONFIGURAZIONE)
+
 # Specifiche
 
 ## &lt;scxml&gt;
@@ -28,7 +29,7 @@ Non può avere come *'id'* la stringa vuota o blank o 'NULL'.
 *'expr'* deve essere 'true' o 'false' oppure un intero. Se *'expr'* è un intero la variabile viene considerata intera; Se *'expr'* è 'true' o 'false' la variabile viene considerata booleana
 
 ## &lt;final&gt;
-Rappresenta uno stato finale. Deve avere attributo *'id'*. Non ci sono controlli a riguardo
+Rappresenta uno stato finale. Deve avere attributo *'id'*. Non può avere come *'id'* la stringa vuota o blank o 'NULL'.
 
 ## &lt;state&gt;
 Rappresenta uno stato XOR. Se non ha figli *&lt;state&gt;* o *&lt;parallel&gt;* si chiama stato atomico, altrimenti si chiama stato gerarchico.
