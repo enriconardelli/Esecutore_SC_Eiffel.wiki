@@ -34,7 +34,7 @@ Serve per dichiarare le variabili del Datamodel. Deve avere come attributi *'id'
 *'expr'* deve essere 'true' o 'false' oppure un intero. Se *'expr'* è un intero la variabile viene considerata intera; Se *'expr'* è 'true' o 'false' la variabile viene considerata booleana
 
 ## &lt;final&gt;
-Rappresenta uno stato finale. Deve avere attributo *'id'*. Non può avere come *'id'* la stringa vuota o blank o 'NULL'.
+Rappresenta uno stato finale. Deve avere attributo *'id'*. *'id'* deve essere un id legittimo.
 
 ## &lt;state&gt;
 Rappresenta uno stato XOR. Se non ha figli *&lt;state&gt;* o *&lt;parallel&gt;* si chiama stato atomico, altrimenti si chiama stato gerarchico.
