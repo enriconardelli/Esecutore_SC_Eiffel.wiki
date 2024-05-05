@@ -2,6 +2,11 @@
 
 Lo scopo di questo file è descrivere le caratteristiche di tutti i file XML che sono riconosciuti ed eseguiti dal progetto SC_XML_fs_1 scritto in EIFFEL. I file eseguibili si basano sulla specifica SCXML con alcune variazioni per renderlo più semplice. Ora elencherò tutti i controlli riguardo la sintassi che esegue il progetto (principalmente nella classe CONFIGURAZIONE)
 
+# Definizioni
+
+Nel seguente testo saranno usate le seguenti definizioni:
+- id illegittimo è una stringa che è vuota o blank o 'NULL' o contiene spazi interni. Le altre stringe sono considerate id legittimi. 
+
 # Specifiche
 
 ## &lt;scxml&gt;
@@ -25,7 +30,7 @@ Deve avere attributo *'version'* con valore '1.0'.
 
 ## &lt;data&gt;
 Serve per dichiarare le variabili del Datamodel. Deve avere come attributi *'id'* e *'expr'*.
-Non può avere come *'id'* la stringa vuota o blank o 'NULL'.
+*'id'* deve essere un id legittimo.
 *'expr'* deve essere 'true' o 'false' oppure un intero. Se *'expr'* è un intero la variabile viene considerata intera; Se *'expr'* è 'true' o 'false' la variabile viene considerata booleana
 
 ## &lt;final&gt;
@@ -33,7 +38,7 @@ Rappresenta uno stato finale. Deve avere attributo *'id'*. Non può avere come *
 
 ## &lt;state&gt;
 Rappresenta uno stato XOR. Se non ha figli *&lt;state&gt;* o *&lt;parallel&gt;* si chiama stato atomico, altrimenti si chiama stato gerarchico.
-Deve avere attributo *'id'*. Non può avere come valore di  *'id'* la stringa vuota o blank o 'NULL' e non può essere un duplicato.
+Deve avere attributo *'id'*. *'id'* deve essere un id legittimo e non può essere un duplicato.
 Può avere *'initial'* come attributo se e solo se non è uno stato atomico. L'eventuale valore di *'initial'* deve essere l' *'id'* di un figlio dello stato. 
 
 #### Può avere come figli:
@@ -48,7 +53,7 @@ Può avere *'initial'* come attributo se e solo se non è uno stato atomico. L'e
 
 ## &lt;parallel&gt;
 Rappresenta uno stato AND.
-Deve avere attributo *'id'*. Non può avere come valore di *'id'* la stringa vuota o blank o 'NULL' e non può essere un duplicato.
+Deve avere attributo *'id'*. *'id'* deve essere un id legittimo e non può essere un duplicato.
 Deve avere come figlio *&lt;state&gt;* o *&lt;parallel&gt;*
 
 #### Può avere come figli:
