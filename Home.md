@@ -21,12 +21,11 @@ Deve avere attributo *'version'* con valore '1.0'.
 
 ## &lt;datamodel&gt;
 È un elemento wrapper che contiene 0 o più elementi *&lt;data&gt;*. (warning se ne contiene 0) 
-Attualmente non viene verificato che i sui figli siano *&lt;data&gt;* ma è sufficiente che abbiano gli attributi corretti.
 
 ## &lt;data&gt;
 Serve per dichiarare le variabili del Datamodel. Deve avere come attributi *'id'* e *'expr'*.
 Non può avere come *'id'* la stringa vuota o blank o 'NULL'.
-*'expr'* deve essere 'true' o 'false' oppure un intero.
+*'expr'* deve essere 'true' o 'false' oppure un intero. Se *'expr'* è un intero la variabile viene considerata intera; Se *'expr'* è 'true' o 'false' la variabile viene considerata booleana
 
 ## &lt;final&gt;
 Rappresenta uno stato finale. Deve avere attributo *'id'*. Non ci sono controlli a riguardo
