@@ -51,7 +51,7 @@ Può avere *'initial'* come attributo se e solo se non è uno stato atomico. L'e
 - &lt;state&gt;
 - &lt;parallel&gt;
 
-*&lt;history&gt;* dovrebbe essere unico.
+Se ci sono più di un figlio *&lt;history&gt;* , allora vengono ignorati gli elementi *&lt;history&gt;* successivi al primo
 
 ## &lt;parallel&gt;
 Rappresenta uno stato AND.
