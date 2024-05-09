@@ -13,7 +13,7 @@ Nel seguente testo saranno usate le seguenti definizioni:
 
 ## &lt;scxml&gt;
 
-Questo è l'elemento di massimo livello del file. 
+Questo deve essere l'elemento di massimo livello del file. 
 
 Deve avere attributo *'xmlns'* con valore 'http://www.w3.org/2005/07/scxml'. 
 Deve avere attributo *'version'* con valore '1.0'.
