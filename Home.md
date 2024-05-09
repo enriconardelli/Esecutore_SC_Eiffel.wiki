@@ -7,7 +7,7 @@ Questa specifica descrive la struttura dei file XML che sono riconosciuti ed ese
 Nel seguente testo saranno usate le seguenti definizioni:
 - id illegittimo è una stringa che è vuota o blank o 'NULL' o contiene spazi interni. Le altre stringe sono considerate id legittimi. 
 - Con *deve* si intende una caratteristica che se non viene soddisfatta dà luogo a un XML non conforme a questa specifica.
-- Con *può* si intende una caratteristica la cui presenza è opzionale
+- Con *può* o *è possibile* si intende una caratteristica la cui presenza è opzionale
 
 # Specifiche
 
