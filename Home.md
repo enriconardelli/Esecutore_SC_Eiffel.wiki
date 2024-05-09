@@ -1,6 +1,6 @@
 # Introduzione
 
-Lo scopo di questo file è descrivere le caratteristiche di tutti i file XML che sono riconosciuti ed eseguiti dal progetto SC_XML_fs_1 scritto in EIFFEL. I file eseguibili si basano sulla specifica SCXML con alcune variazioni per renderlo più semplice. Ora elencherò tutti i controlli riguardo la sintassi che esegue il progetto (principalmente nella classe CONFIGURAZIONE)
+Questa specifica descrive la struttura dei file XML che sono riconosciuti ed eseguiti dal progetto SC_XML_fs_1 scritto in EIFFEL. La specifica si basa sulla specifica SCXML (StateChart XML del W3C https://www.w3.org/TR/2015/REC-scxml-20150901/) con alcune variazioni per renderla più semplice. Il progetto SC_XML_fs_1 dovrebbe rilevare tutti i file XLM che non soddisfano questa specifica.
 
 # Definizioni
 
