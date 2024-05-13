@@ -17,7 +17,7 @@ Questo deve essere l'elemento di massimo livello del file.
 
 Deve avere attributo *'xmlns'* con valore 'http://www.w3.org/2005/07/scxml'. 
 Deve avere attributo *'version'* con valore '1.0'.
- È possibile inserire attributo *'initial'* per specificare lo stato iniziale. Se c'è *'initial'* il suo valore deve essere un *'id'* valido cioè deve essere *'id'* di uno stato. (warning se non è presente *'initial'*) 
+ È possibile inserire attributo *'initial'* per specificare lo stato iniziale. Se c'è *'initial'* il suo valore deve essere un *'id'* valido cioè deve essere *'id'* di uno stato che gli è figlio. (warning se non è presente *'initial'*) 
 
 #### Può avere come figli:
 - &lt;state&gt;
