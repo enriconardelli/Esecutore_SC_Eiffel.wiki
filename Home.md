@@ -43,6 +43,8 @@ Rappresenta uno stato XOR. Se non ha figli *&lt;state&gt;* o *&lt;parallel&gt;* 
 Deve avere attributo *'id'*. *'id'* deve essere un id legittimo e non può essere un duplicato.
 Può avere *'initial'* come attributo se e solo se non è uno stato atomico. L'eventuale valore di *'initial'* deve essere l' *'id'* di un figlio dello stato. 
 
+Se è figlio di un *&lt;parallel&gt;* può avere l'attributo *'priority'* con valore un intero, per scegliere esplicitamente le priorità delle transizioni che partono dai figli dello stato parallel.
+
 #### Può avere come figli:
 - &lt;transition&gt;
 - &lt;onentry&gt;
@@ -57,6 +59,8 @@ Se ci sono più di un figlio *&lt;history&gt;* , allora vengono ignorati gli ele
 Rappresenta uno stato AND.
 Deve avere attributo *'id'*. *'id'* deve essere un id legittimo e non può essere un duplicato.
 Deve avere come figlio *&lt;state&gt;* o *&lt;parallel&gt;*
+
+Se è figlio di un *&lt;parallel&gt;* può avere l'attributo *'priority'* con valore un intero, per scegliere esplicitamente le priorità delle transizioni che partono dai figli dello stato parallel.
 
 #### Può avere come figli:
 - &lt;transition&gt;
@@ -79,8 +83,9 @@ La transizione singola è illegale se il minimo antenato comune (MAC)  di sorgen
 La transizione singola può avere l'attributo *'type'* con valore 'internal' per specificare se la transizione è interna quando è possibile.
 *transition* può avere attributo *'event'* con valore qualsiasi.
 *transition* può avere attributo *'cond'*. L'eventuale valore di *'cond'* non può essere stringa vuota o blank o NULL. La condizione deve l'id di un booleano nel datamodel oppure l'id di un intero nel datamodel seguito da una espressione seguita da un valore intero.
-L'espressione deve essere una tra le seguenti:'>', '<', '<=', '>=', '=', '/='. Attualmente non sono controllate tutte.
+L'espressione deve essere una tra le seguenti:'>', '<', '<=', '>=', '=', '/='. 
 
+Può avere l'attributo *'priority'* con valore un intero, per scegliere esplicitamente le priorità tra le transizioni figlie di uno stesso stato.
 
 #### Può avere come figli:
 - &lt;assign&gt;
