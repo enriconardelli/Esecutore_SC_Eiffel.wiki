@@ -82,7 +82,8 @@ La transizione singola è illegale se il minimo antenato comune (MAC)  di sorgen
 Il motivo per cui questi due tipi di transizioni sono illegali è il seguente:
 * una transizione che attraversa la frontiera fra componenti parallele è concettualmente scorretta dal momento che queste sono tutte in esecuzione contemporanea e quindi non ha senso dire che lo stato "passa" da una componente all'altra
 * una transizione che va in verticale connettendo in modo continuo stati che sono tutti paralleli dal più alto fino al genitore del più basso è concettualmente scorretta dal momento che non viene effettuata una transizione che sceglie uno stato in alternativa ad altri: anche quando il più basso è XOR, se il genitore è AND (e ci sono tutti AND risalendo fino al più alto), andare nello stato più basso vuol dire andare anche in tutti gli stati fratelli del più basso che sono figli dello stesso stato AND.
-C'è un esempio in [questo documento](https://github.com/enriconardelli/Esecutore_SC_Eiffel/blob/master/SC_XML_fs_1/test_data/transizioni/transizioni-legali-illegali.pdf).
+
+C'è un esempio con svariate transizioni legali e illegali in [questo documento](https://github.com/enriconardelli/Esecutore_SC_Eiffel/blob/master/SC_XML_fs_1/test_data/transizioni/transizioni-legali-illegali.pdf).
 
 
 La transizione singola può avere l'attributo *'type'* con valore 'internal' per specificare se la transizione è interna quando è possibile.
